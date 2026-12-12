@@ -31,7 +31,7 @@
 
 
 ### 📡 Соц.сети
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?style=for-the-badge&logo=telegram)](https://t.me/Z1teexNewer)
+[![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?style=for-the-badge&logo=telegram)](https://t.me/ZiteexNewer)
 
 ---
 <p align="center">
