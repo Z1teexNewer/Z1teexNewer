@@ -8,8 +8,7 @@
 
 ### 👨‍🚀 Обо мне:
 Привет! Я **Z1txw**
-* 🚀 **Цель:** бэкенд, кибербезопасность-пентест
-* 🔭 **потом придумаю:** 
+* 🚀 **Цель:** бэкенд
 
 ---
 
@@ -17,18 +16,15 @@
 
 | Направление | Инструменты |
 | :--- | :--- |
-| **Frontend** | `html [basic]` `css [super-basic]` цель js |
-| **Backend** | `Python`, `FastAPI`, `Go` |
+| **Frontend** | `html [basic]` `css [basic]` `js [basic]` |
+| **Backend** | `Python`, `FastAPI`, `Django`, `Playwright`, `Aiogram`, `Go` |
 | **Control** | `GitHub`, `VS Code` |
 
 
 ### 🛰 Сейчас я изучаю (Researching)
-- [ ] **База:** Go и C++ для высокопроизводительных скриптов.
-- [ ] **Backend:** Глубокое погружение в Django и создание ботов на Aiogram для фона.
-- [ ] **CyberSecurity:** Основы тестирования на проникновение, инструменты и их логику.
-
-
-![WakaTime](https://img.shields.io/badge/WakaTime-Tracking-blueviolet?style=for-the-badge&logo=wakatime)
+- [ ] **База:** Go для высокопроизводительных скриптов.
+- [ ] **Backend:** Глубокое погружение в GO и Django.
+- [ ] **CyberSecurity:** Изучение уязвимостей для защиты своих программ.
 
 
 
