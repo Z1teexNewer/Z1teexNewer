@@ -4,36 +4,27 @@
   <img src="./pexels-felix-mittermeier-1205301.jpg" alt="Space Banner" width="100%">
 </p>
 
----
+### Привет, я Z1teexNewer 👋
 
-### 👨‍🚀 Обо мне:
-Привет! Я **Z1txw**
-* 🚀 **Цель:** бэкенд
+Backend-разработчик (Go / Python) с фокусом на надёжность, безопасность и архитектуру данных.
 
 ---
 
-### 🛠 Мой стек технологий (Payload)
+### 🛠 Стек технологий
 
-| Направление | Инструменты |
-| :--- | :--- |
-| **Frontend** | `html [basic]` `css [basic]` `js [basic]` |
-| **Backend** | `Python`, `FastAPI`, `Django`, `Playwright`, `Aiogram`, `Go` |
-| **Control** | `GitHub`, `VS Code` |
-
-
-### 🛰 Сейчас я изучаю (Researching)
-- [ ] **База:** Go для высокопроизводительных скриптов.
-- [ ] **Backend:** Глубокое погружение в GO и Django.
-- [ ] **CyberSecurity:** Изучение уязвимостей для защиты своих программ.
-
-
-
-
-
-### 📡 Соц.сети
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-blue?style=for-the-badge&logo=telegram)](https://t.me/ZiteexNewer)
+* **Языки:** Go, Python, SQL
+* **Backend и API:** net/http, Django, FastAPI, REST API, JWT, Idempotency
+* **Базы данных:** PostgreSQL (транзакции, блокировки, индексы, триггеры), SQLite
+* **Тестирование и инструменты:** pytest, asyncio, httpx, Git, Linux
 
 ---
-<p align="center">
-  <i>"In code we trust."</i>
-</p>
+
+### 📌 Ключевые проекты
+
+* **[Transaction Service (Double-Entry Ledger)](https://github.com)** — финансовое ядро на Go и PostgreSQL с моделью двойной записи, пессимистичной блокировкой счетов (`FOR UPDATE`), идемпотентностью, JWT и нагрузочными тестами на Python.
+
+---
+
+### 📫 Контакты
+
+[![Telegram](https://shields.io)](https://t.me/ZiteexNewer)
