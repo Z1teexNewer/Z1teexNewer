@@ -19,8 +19,6 @@ Backend-разработчик (Go / Python) с фокусом на надёжн
 
 ### 📌 Ключевые проекты
 
-* **[Transaction Service (Double-Entry Ledger)](https://github.com)** — финансовое ядро на Go и PostgreSQL с моделью двойной записи, пессимистичной блокировкой счетов (`FOR UPDATE`), идемпотентностью, JWT и нагрузочными тестами на Python.
-
 ---
 
 ### 📫 Контакты
